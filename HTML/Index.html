@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar HTML</title>
+</head>
+<body>
+
+  <!--Heaer-->
+  <h1>Halo saya sedang belajar HTML</h1>
+  <h2>HTML itu asik</h2>
+  <h3>HTLM itu menyenangkan</h3>
+  <h4>HTML itu menyenagkan belajarnya</h4>
+  <h5>HTLM itu menyenangkan</h5>
+
+  <!--paragraf-->
+  <p>
+    Lorem ipsum dolor sit amet, consectetur adipisicing elit. <br>
+    At itaque velit natus temporibus quae deleniti voluptatem ad laudantium, modi exercitationem, fugit, aliquid dicta vero nobis tempora? Quia cumque natus possimus fuga magni unde obcaecati, commodi beatae dicta in sequi sed neque sit facere harum. Esse in maxime libero rerum eligendi.
+  </p>
+  
+  <p>
+    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illum, animi.
+  </p>
+  
+   <!--Link-->
+    <a href="https://www.youtube.com/" target="_blank" title="@fahmifn chanel">kunjungi chanel saya</a>
+    <a href="Home.html" target="_blank">Halaman Home</a>
+
+    <!--Gambar-->
+    <img src="https://www.idn.id/wp-content/uploads/2023/02/Logo-Background.png" width="200" alt="benner">
+    <img src="Asset/Logo.png" width="200" alt="lokal">
+
+    <!--Uder List-->
+    <ul style="list-style: square;">
+        <li>Mie Ayam</li>
+        <li>bakso</li>
+        <li>soto</li>
+        <li>sate</li>
+    </ul>
+
+    <!--ordered List-->
+
+    <ol type="i" start="10">
+        <li>Jus Mangga</li>
+        <li>Jus Apel</li>
+        <li>Jus Tomat</li>
+        <li>Jus Pepaya</li>
+    </ol>
+
+    <!--div-->
+    <div class="Header">
+    <div clas="logo"></div>
+    <div clas="navbar"></div>
+    <ul>
+        <li>Home</li>
+        <li>beranda</li>
+        <li>Proyek</li>
+    </ul>
+    </div>
+
+    <div class="content"></div>
+    <H1> Berita Harian <span style="color: orangered; font-family: Verdana, Geneva, Tahoma, sans-serif;">Jakarta</span>Terbaru<span> </span></H1>
+
+    <!--
+    class boleh digunakan ulang
+    id = kalau bisa hanya 1 di setiap halaman idetiknya untuk JS
+    -->
+
+    <!--Form HTML-->
+    <form action="#" method="post">
+
+        <div class="group Form"></div>
+        <label for="">Nama Lengkap</label>
+        <input type="text" name="full_name" required replaceholder="masukan nama lengkap">
+    </form>
+
+    <!--Dropdown Menu-->
+    <select name="mont" id="mont">
+        <option value="" disabled>Pilih bulan</option>
+        <option value="">Januari</option>
+        <option value="">February</option>
+        <option value="">Maret</option>
+        <option value="">April</option>
+        <option value="">Mei</option>
+        <option value="">Juni</option>
+        <option value="">Juli</option>
+        <option value="">Agustus</option>
+        <option value="">september</option>
+        <option value="">Okteber</option>
+        <option value="">november</option>
+        <option value="">Desember</option>
+    </select>
+
+    <!-- Teks Area-->
+    <textarea name="keterangan" id="" cols="" rows=""> </textarea>
+
+    <!--setiap form jika datanya ingin diolah wajib ada button submit-->
+    <div class="group Form">
+        <button type="submit">Tambah</button>
+    </div>
+
+    <!-- Tabel-->
+    <table border="1" style="width: 80%; margin: 30px 0 ; border-collapse: collapse;">
+        <!-- Thead-->
+         <head>
+            <th>nama lengkap</th>
+            <th>prodi</th>
+            <th>falkultas</th>
+            <th>Nim</th>
+            <th>Alamat</th>
+         </head>
+         <tbody>
+            <tr>
+            <td style="padding: 10px;" colspan="5" >Asep sedang cuti</td>
+            </tr>
+
+        <tr>
+            <td style="padding: 10px;" >Jajang</td>
+            <td style="padding: 10px;" >Teknik Informatika</td>
+            <td style="padding: 10px;" rowspan="3" >Fakultas Ilmu Komputer</td>
+            <td style="padding: 10px;" >234434</td>
+            <td style="padding: 10px;" >Jakarta Barat</td>
+        </tr>
+
+        <tr>
+            <td style="padding: 10px;" >Ntis</td>
+            <td style="padding: 10px;" >Teknik Informatika</td>
+            <td style="padding: 10px;" >234435</td>
+            <td style="padding: 10px;" >Jakarta Barat</td>
+          </tr>
+
+        <tr>
+            <td style="padding: 10px;" >Dadang</td>
+            <td style="padding: 10px;" >Teknik Informatika</td>
+            <td style="padding: 10px;" >234435</td>
+            <td style="padding: 10px;" >Jakarta Barat</td>
+        </tr>
+
+
+    </tbody>
+    </table>
+</body>
+</html>
